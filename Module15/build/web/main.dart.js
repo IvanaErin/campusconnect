@@ -48092,7 +48092,7 @@ if(q===$){s=r.aav()
 r.a!==$&&A.at()
 r.a=s
 q=s}return q},
-aav(){var s,r="application/json",q=A.aWx("https://campusconnect-liix.onrender.com/api/v1",B.Gw,A.aB(["Accept",r,"Content-Type",r],t.N,t.z),B.GB),p=new A.Q9(A.b([B.DS],t.i6))
+aav(){var s,r="application/json",q=A.aWx("https://campusconnect-liix.onrender.com/api",B.Gw,A.aB(["Accept",r,"Content-Type",r],t.N,t.z),B.GB),p=new A.Q9(A.b([B.DS],t.i6))
 p.M(p,B.Kh)
 s=new A.a8x($,p,$,new A.acp(51200),!1)
 s.a_p$=q
